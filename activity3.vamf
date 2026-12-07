@@ -49,14 +49,6 @@
 					],
 	"requirements":[
 						{
-							"name": "pool",
-							"value": "startupteardown"
-						},
-						{
-							"name": "pool",
-							"value": "triggered"
-						},
-						{
 							"name": "agent_name",
 							"value": "vel-jordan-docker.vel.scs.is.keysight.com"
 						},
@@ -86,14 +78,6 @@
 					],
 	"requirements":[
 						{
-							"name": "pool",
-							"value": "startupteardown"
-						},
-						{
-							"name": "pool",
-							"value": "triggered"
-						},
-						{
 							"name": "agent_name",
 							"value": "vel-jordan-docker.vel.scs.is.keysight.com"
 						},
@@ -109,14 +93,6 @@
 	"parameterFilePath": "main/simpleTestCase/test_cases/parameters.ffpt",
 	"requirements":[
 						
-						{
-							"name": "pool",
-							"value": "startupteardown"
-						},
-						{
-							"name": "pool",
-							"value": "triggered"
-						},
 						{
 							"name": "agent_name",
 							"value": "vel-jordan-docker.vel.scs.is.keysight.com"
