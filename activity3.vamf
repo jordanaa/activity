@@ -79,23 +79,21 @@
 	"requirements":[
 						{
 							"name": "agent_name",
-							"value": "jordan_1"
+							"value": "jordan"
 						},
 						{
 							"name": "pool",
 							"value": "driver"
 						}
-						
 					]
       },
       {
         "testPath": "main/simpleTestCase/test_cases/parameters.fftc",
 	"parameterFilePath": "main/simpleTestCase/test_cases/parameters.ffpt",
 	"requirements":[
-						
 						{
 							"name": "agent_name",
-							"value": "jordan_1"
+							"value": "jordan"
 						},
 						{
 							"name": "pool",
