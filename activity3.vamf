@@ -58,7 +58,7 @@
 						},
 						{
 							"name": "agent_name",
-							"value": "vel-jordan2.velocity-pv.lwd.spirenteng.com"
+							"value": "vel-jordan-docker.vel.scs.is.keysight.com"
 						},
 						{
 							"name": "pool",
@@ -95,7 +95,7 @@
 						},
 						{
 							"name": "agent_name",
-							"value": "vel-jordan2.velocity-pv.lwd.spirenteng.com"
+							"value": "vel-jordan-docker.vel.scs.is.keysight.com"
 						},
 						{
 							"name": "pool",
@@ -119,7 +119,7 @@
 						},
 						{
 							"name": "agent_name",
-							"value": "vel-jordan2.velocity-pv.lwd.spirenteng.com"
+							"value": "vel-jordan-docker.vel.scs.is.keysight.com"
 						},
 						{
 							"name": "pool",
